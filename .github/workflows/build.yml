@@ -39,6 +39,7 @@ jobs:
         run: |
           cat <<EOF > domain-list-community/data/my-direct
           include:apple-update
+          include:huggingface
           include:microsoft
           include:icloud
           include:speedtest
