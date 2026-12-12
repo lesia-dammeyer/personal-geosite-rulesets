@@ -46,7 +46,6 @@ jobs:
           include:twitch
           include:vimeo
           include:category-games
-          include:google-play
           include:category-web-archive
           include:internet-archive
           include:onedrive
