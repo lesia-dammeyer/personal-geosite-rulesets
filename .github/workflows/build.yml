@@ -43,7 +43,6 @@ jobs:
           include:microsoft
           include:icloud
           include:speedtest
-          include:youtube
           include:twitch
           include:vimeo
           include:category-games
